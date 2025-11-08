@@ -1,0 +1,6 @@
+@Employee_Performance_Tracker_HostAddress = http://localhost:5252
+
+GET {{Employee_Performance_Tracker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
